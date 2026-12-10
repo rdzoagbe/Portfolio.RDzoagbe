@@ -86,7 +86,7 @@ C = {
     summary='Responsable IT et infrastructure, 7 ans en informatique dont 3 à la tête de l’IT '
             'd’organisations internationales : Host Broadcast Services, Jeux Olympiques de Paris 2024, '
             'Zenly (groupe Snap), AKUR8. Spécialiste Microsoft 365, Intune, Entra ID et Okta. '
-            'Bilingue français/anglais. Disponible immédiatement pour un CDI en Île-de-France.',
+            'Bilingue français/anglais. Disponible immédiatement, en mission ou en CDI.',
     kpis=[('-80 %', 'temps de résolution<br/>des incidents (HBS)'),
           ('600+', 'utilisateurs, 5 sites,<br/>production 24/7'),
           ('250+', 'utilisateurs aux Jeux<br/>de Paris 2024'),
@@ -160,7 +160,7 @@ C = {
     summary='IT and infrastructure manager with 7 years in IT, including 3 running IT for international '
             'organisations: Host Broadcast Services, the Paris 2024 Olympic Games, Zenly (Snap Inc.) and AKUR8. '
             'Specialist in Microsoft 365, Intune, Entra ID and Okta. Bilingual French/English. '
-            'Available immediately for a permanent role in the Paris area.',
+            'Available immediately, for a contract assignment or a permanent role.',
     kpis=[('-80%', 'incident resolution<br/>time (HBS)'),
           ('600+', 'users, 5 sites,<br/>24/7 production'),
           ('250+', 'users at the Paris<br/>2024 Games'),
