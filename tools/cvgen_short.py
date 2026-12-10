@@ -127,7 +127,7 @@ C = {
               '<b>Ahenora</b> (ahenora.com) : application d’organisation familiale publiée sur l’App Store, '
               'Google Play et le web.'],
     older=[('<b>Analyste support technique</b> \u00b7 Dechert LLP, cabinet international \u00b7 SLA respectés à plus de 99 %', 'Juin 2021 \u2013 Juil. 2022'),
-           ('<b>Technicien support</b> \u00b7 The American University of Paris \u00b7 support N1/N2, parc Mac et mobile', 'Avr. 2021 \u2013 Mai 2021'),
+           ('<b>Technicien support</b> \u00b7 The American University of Paris \u00b7 support N1/N2, Mac et iPhone (Jamf)', 'Avr. 2021 \u2013 Mai 2021'),
            ('<b>Technicien support N2/N3</b> \u00b7 Artemys \u00b7 Microsoft 365, migration Windows 10, réseau Cisco', 'Avr. 2020 \u2013 Avr. 2021'),
            ('<b>Support N1/N2</b> \u00b7 Cabinet Alain Bensoussan Avocats \u00b7 premier poste en informatique', 'Févr. 2019 \u2013 Avr. 2020'),
            ('<b>Aide-soignant</b> \u00b7 établissements de santé, puis reconversion vers l\u2019informatique', '2009 \u2013 2017')],
@@ -200,7 +200,7 @@ C = {
               'accountants (duplicates, renewals, former employees who still have access).',
               '<b>Ahenora</b> (ahenora.com): family organisation app published on the App Store, Google Play and the web.'],
     older=[('<b>Technical Support Analyst</b> \u00b7 Dechert LLP, international law firm \u00b7 99%+ SLA compliance', 'Jun 2021 \u2013 Jul 2022'),
-           ('<b>Support Technician</b> \u00b7 The American University of Paris \u00b7 L1/L2 support, Mac and mobile fleet', 'Apr 2021 \u2013 May 2021'),
+           ('<b>Support Technician</b> \u00b7 The American University of Paris \u00b7 L1/L2 support, Mac and iPhone (Jamf)', 'Apr 2021 \u2013 May 2021'),
            ('<b>L2/L3 Support Technician</b> \u00b7 Artemys \u00b7 Microsoft 365, Windows 10 migration, Cisco network', 'Apr 2020 \u2013 Apr 2021'),
            ('<b>L1/L2 Support</b> \u00b7 Alain Bensoussan Avocats \u00b7 first IT role', 'Feb 2019 \u2013 Apr 2020'),
            ('<b>Healthcare assistant</b> \u00b7 hospitals and care facilities, then a career change into IT', '2009 \u2013 2017')],
