@@ -100,8 +100,8 @@ C = {
                       'Sécurité : scripts PowerShell reliés à Defender (blocage automatique d’un compte compromis, '
                       '<b>incident contenu en 45 min</b>), droits d’administration temporaires suivis via Intune, '
                       'contribution au déploiement de la MFA et de l’accès conditionnel.',
-                      'Autopilot et Intune : <b>préparation des postes 30 % plus rapide</b> ; modernisation réseau et '
-                      'serveurs ; tableaux de bord direction.']),
+                      'Autopilot et Intune : <b>préparation des postes 30 % plus rapide</b> ; WiFi (Meraki) ; base de '
+                      'connaissances ; tableaux de bord (volume, charge par personne, demandes fréquentes).']),
         dict(role='Responsable IT – Jeux Olympiques et Paralympiques de Paris 2024', date='Mars 2024 – Mars 2025',
              company='The iLUKA Collective', ctx='CDD pour les Jeux, puis mission au Royaume-Uni · 250+ utilisateurs',
              bullets=['<b>Point de contact IT unique</b> de tous les départements : conception et exploitation de '
@@ -174,8 +174,8 @@ C = {
                       'Security: PowerShell scripts linked to Defender (automatic blocking of a compromised account, '
                       '<b>incident contained in 45 min</b>), time-limited admin rights tracked through Intune, '
                       'contribution to the MFA and Conditional Access rollout.',
-                      'Autopilot and Intune: <b>30% faster device provisioning</b>; network and server upgrades; '
-                      'dashboards for management.']),
+                      'Autopilot and Intune: <b>30% faster device provisioning</b>; WiFi (Meraki); knowledge base; '
+                      'dashboards (volume, workload per person, frequent requests).']),
         dict(role='IT Manager – Paris 2024 Olympic and Paralympic Games', date='Mar 2024 – Mar 2025',
              company='The iLUKA Collective', ctx='Fixed-term contract for the Games, then an assignment in the UK · 250+ users',
              bullets=['<b>Single IT point of contact</b> for every department: designed and ran the site infrastructure '
